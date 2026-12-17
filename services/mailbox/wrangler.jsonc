@@ -26,6 +26,7 @@
 		"RETENTION_MAX_DAYS": "365",
 		"ACCOUNT_QUOTA_BYTES": "1000000000",
 		"ACCOUNT_MAX_MAILBOXES": "20"
+        "Secret": "0b3daefd-9876-4ef0-906a-b091c0792000"
 	},
 	"observability": {
 		"enabled": true,
