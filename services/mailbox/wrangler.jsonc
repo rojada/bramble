@@ -22,7 +22,6 @@
 		{ "name": "ADDRESS_LIMIT", "namespace_id": "1003", "simple": { "limit": 1200, "period": 60 } }
 	],
 	"triggers": { "crons": ["17 * * * *"] },
-	"secrets": { "required": ["ACCOUNT_KEY"] },
 	"vars": {
 		"RETENTION_MAX_DAYS": "365",
 		"ACCOUNT_QUOTA_BYTES": "1000000000",
